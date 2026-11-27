@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add your sitemap here once the site has a permanent domain, e.g.
+# Sitemap: https://your-domain.com/sitemap.xml
