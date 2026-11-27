@@ -7,8 +7,10 @@ deliberately role-neutral, so the same site works for engineering, AI, data or
 product applications. Warm cream palette, serif display type, paper grain and a
 small set of purposeful interactions.
 
+**Live:** <https://nithyaa021.github.io/>
+
 **Stack:** Vite · React · TypeScript · Tailwind CSS v4 · Framer Motion.
-The site is fully static — no server or database required.
+The site is fully static - no server or database required.
 
 ---
 
@@ -130,6 +132,20 @@ relative paths.
 
 ## Deploy
 
+This repo deploys automatically to GitHub Pages at
+<https://nithyaa021.github.io/> on every push to `main`, using the workflow in
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) (build with
+`npm run build`, publish `dist/`). To publish a change, just commit and push:
+
+```bash
+git add -A
+git commit -m "Update content"
+git push
+```
+
+Watch the run with `gh run watch -R nithyaa021/nithyaa021.github.io`; it takes
+about a minute.
+
 ### Vercel
 
 1. Push the project to a Git repository.
@@ -138,6 +154,8 @@ relative paths.
 4. Deploy — no environment variables are needed.
 
 ### GitHub Pages
+
+The Actions workflow above handles this. Manual alternative:
 
 1. Run `npm run build`.
 2. Publish the `dist/` folder to the `gh-pages` branch, or use an Actions
